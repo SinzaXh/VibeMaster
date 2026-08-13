@@ -1,5 +1,5 @@
-pyrogram==2.0.106
+pyrofork>=2.3.69
 tgcrypto
-pytgcalls==2.0.0.dev8
-youtube_dl
+py-tgcalls==2.3.3
+yt-dlp
 python-dotenv
